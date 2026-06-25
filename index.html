@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Modern Todo App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+
+<div class="app">
+
+
+    <header>
+        <h1><i class="fa-solid fa-list-check"></i> My Tasks</h1>
+        <p>Manage your daily activities</p>
+    </header>
+
+
+    <div class="main">
+
+
+        <!-- FORM -->
+
+        <section class="form-box">
+
+
+            <input id="title" 
+            type="text" 
+            placeholder="Enter task title">
+
+
+            <textarea id="description"
+            placeholder="Enter task description"></textarea>
+
+
+            <input id="date"
+            type="datetime-local">
+
+
+            <button id="addBtn">
+                Add Task
+            </button>
+
+
+        </section>
+
+
+
+        <!-- TASKS -->
+
+
+        <section class="tasks">
+
+
+            <div id="empty-state">
+
+                <i class="fa-solid fa-clipboard"></i>
+
+                <h2>No Tasks</h2>
+
+                <p>Create your first task</p>
+
+            </div>
+
+
+            <ul id="task-list"></ul>
+
+
+        </section>
+
+
+
+    </div>
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
